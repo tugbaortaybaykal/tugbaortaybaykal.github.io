@@ -46,13 +46,14 @@ Alongside the trade work I write on monetary policy and central-bank
 communication in emerging markets, much of it with Melikşah Baykal.
 :::
 
+<!-- FOTOĞRAF EKLEMEK İÇİN: portreyi files/portrait.jpg olarak koyun ve
+     aşağıdaki üç satırın başındaki yorum işaretlerini kaldırın. Sayfa düzeni
+     iki sütuna kendiliğinden geçer, başka hiçbir yeri değiştirmeniz gerekmez.
+
 ::: {.hb-portrait}
-<!-- To add a photo: put a portrait at files/portrait.jpg and replace this whole
-     block with:   ![](files/portrait.jpg)                                    -->
-::: {.hb-portrait-placeholder}
-portrait<br>goes here
+![](files/portrait.jpg)
 :::
-:::
+-->
 :::
 
 ::: {.hb-links}

@@ -131,13 +131,24 @@ h3 {
 
 // --- Home: identity block --------------------------------------------------
 
+// One column by default, so the page is whole with no photograph. Drop a
+// .hb-portrait block back into index.qmd and the second column returns on its
+// own: no other edit needed.
 .hb-hero {
   display: grid;
-  grid-template-columns: 1fr 9.5rem;
+  grid-template-columns: 1fr;
   gap: 2.4rem;
   align-items: start;
   margin-top: 0.6rem;
 }
+
+.hb-hero:has(.hb-portrait) {
+  grid-template-columns: 1fr 9.5rem;
+}
+
+// Without a portrait column the prose would otherwise run the full width, and
+// a 46rem measure is too long to read comfortably.
+.hb-hero-text { max-width: 40rem; }
 
 .hb-hero-name {
   font-size: 2.05rem;

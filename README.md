@@ -115,14 +115,23 @@ Alan adı sizin olduğu için, ileride kurum değiştirdiğinizde link değişme
 
 ## Fotoğraf eklemek
 
-Portre fotoğrafını `files/portrait.jpg` olarak koyun, sonra `index.qmd`
-içindeki `hb-portrait` bloğunu şununla değiştirin:
+Site şu an fotoğrafsız çalışıyor ve öyle de tamamlanmış görünüyor. Fotoğraf
+eklemek isterseniz portreyi `files/portrait.jpg` olarak koyun ve `index.qmd`
+içindeki yorum satırlarını açın:
 
 ```
 ::: {.hb-portrait}
 ![](files/portrait.jpg)
 :::
 ```
+
+Düzen iki sütuna kendiliğinden geçer, CSS'te hiçbir şey değiştirmeniz gerekmez
+(`.hb-hero:has(.hb-portrait)` kuralı bunu hallediyor).
+
+İyi bir portre için: düz ve sade bir duvarın önünde, pencereden gelen gündüz
+ışığına dönük, omuz hizasından yukarısı, telefonun arka kamerası, portre modu
+kapalı. Kare veya 4:5 dikey çekin. Dosyayı bana gönderirseniz kırpma ve ölçü
+işini ben yaparım.
 
 ## Makale PDF'i eklemek
 
