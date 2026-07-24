@@ -13,7 +13,8 @@ project:
 website:
   title: "Tuğba Ortay Baykal"
   description: "Tuğba Ortay Baykal, Ph.D. Economist working on international trade, trade policy and applied econometrics. Doctoral researcher at GSEFM, Goethe University Frankfurt, and Department of Economics, OSTIM Technical University, Ankara."
-  site-url: "https://www.tugbabaykal.com"
+  # Kendi alan adınızı aldığınızda burayı ve CNAME dosyasını güncelleyin.
+  site-url: "https://tugbaortaybaykal.github.io"
   favicon: files/favicon.svg
   open-graph: true
   twitter-card: false

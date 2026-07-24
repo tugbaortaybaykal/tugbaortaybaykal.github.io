@@ -56,12 +56,17 @@
     Liberalisation behaves like a long-horizon investment, not a switch.
   tags: [Trade agreements, Event study, Turkey]
 
+# Published under a title different from the submitted one ("No Puzzle After
+# All? Distance Elasticities in Turkish Trade Under Structural Estimation").
+# The title below is the one registered with the DOI, which is what a reader
+# resolves to and what should be cited.
 - id: 8
-  title: "No Puzzle After All? Distance Elasticities in Turkish Trade Under Structural Estimation"
+  title: "Revising the Distance Puzzle: Structural Gravity Evidence from Türkiye"
   authors: "Baykal, T. O."
   year: 2026
   status: published
-  journal: "Journal of Business Economics and Finance"
+  journal: "Journal of Business, Economics and Finance"
+  doi: "10.17261/pressacademia.2026.2033"
   summary: >
     On CEPII data for 1996–2020, Türkiye's distance elasticity falls by roughly 65 per cent,
     from about −1.70 to −0.58, once heteroskedasticity, zero trade flows and home bias are

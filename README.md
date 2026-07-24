@@ -66,21 +66,26 @@ depoda saklamak bilgiyi arka kapıdan sızdırırdı. O eşleşmenin tek adresi
 
 ## İlk kurulum (bir kez)
 
-1. GitHub'da hesap açın ve `KULLANICIADI.github.io` adında **public** bir depo
-   oluşturun (README eklemeden, boş).
-2. Bu klasörde:
+Depo yerelde hazır, ilk commit'ler atılmış ve `origin` tanımlı. Geriye üç adım
+kalıyor:
+
+1. GitHub'da `tugbaortaybaykal.github.io` adında **public** bir depo oluşturun.
+   Hiçbir kutuyu işaretlemeyin, README veya .gitignore eklemeyin, tamamen boş
+   olsun.
+2. Bu klasörde tek komut:
 
    ```bash
-   git init -b main
-   git add -A
-   git commit -m "Akademik site"
-   git remote add origin https://github.com/KULLANICIADI/KULLANICIADI.github.io.git
    git push -u origin main
    ```
 
+   Kullanıcı adı ve şifre sorarsa, şifre yerine GitHub'dan alacağınız bir
+   *personal access token* girilir (Settings → Developer settings → Personal
+   access tokens → Tokens (classic) → Generate new token → `repo` yetkisi).
 3. GitHub'da depo → **Settings → Pages**: "Source" olarak *Deploy from a branch*,
    branch `main`, klasör `/docs` seçin ve kaydedin.
-4. Bir iki dakika sonra site `https://KULLANICIADI.github.io` adresinde açılır.
+
+Bir iki dakika sonra site `https://tugbaortaybaykal.github.io` adresinde açılır.
+Bundan sonrası tek komut: `./publish.sh "not"`.
 
 ## Kendi alan adını bağlamak
 
@@ -95,7 +100,7 @@ depoda saklamak bilgiyi arka kapıdan sızdırırdı. O eşleşmenin tek adresi
 
    | Tip | İsim | Değer |
    |---|---|---|
-   | CNAME | `www` | `KULLANICIADI.github.io` |
+   | CNAME | `www` | `tugbaortaybaykal.github.io` |
    | A | `@` | `185.199.108.153` |
    | A | `@` | `185.199.109.153` |
    | A | `@` | `185.199.110.153` |
