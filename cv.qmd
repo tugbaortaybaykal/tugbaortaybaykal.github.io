@@ -1,6 +1,6 @@
 ---
 title: "Curriculum vitae"
-description-meta: "Curriculum vitae of Tuğba Ortay Baykal, Ph.D., Department of Economics, OSTIM Technical University, Ankara."
+description-meta: "Curriculum vitae of Tuğba Ortay Baykal, Ph.D., doctoral researcher at GSEFM, Goethe University Frankfurt, and Department of Economics, OSTIM Technical University, Ankara."
 format:
   html: default
   pdf:
@@ -24,14 +24,21 @@ the [research page](research.qmd).
 :::
 
 **Tuğba Ortay Baykal, Ph.D.**\
+Graduate School of Economics, Finance and Management (GSEFM), Goethe University Frankfurt\
 Department of Economics, OSTIM Technical University, Ankara, Türkiye\
-[tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr) · ORCID [0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523)
+[tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr) · [s4847066@stud.uni-frankfurt.de](mailto:s4847066@stud.uni-frankfurt.de)\
+ORCID [0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523) · [linkedin.com/in/tugbaortaybaykal](https://www.linkedin.com/in/tugbaortaybaykal/)
 
-## Appointment
+## Affiliations
+
+**2026–present** · Doctoral researcher, Graduate School of Economics, Finance and Management (GSEFM), Goethe University Frankfurt
 
 **2026–present** · Department of Economics, OSTIM Technical University, Ankara, Türkiye
 
 ## Education
+
+**2026–** · Ph.D. in Economics, Graduate School of Economics, Finance and Management (GSEFM), Goethe University Frankfurt\
+Admitted for the winter semester 2026/27 with tuition exemption.
 
 **2026** · Ph.D. in International Trade, Istanbul Commerce University\
 *Dissertation:* "Anatomy of Gravitational Force: An Econometric Analysis of Turkey's Bilateral Trade Flows." Advisor: Prof. Dr. Elif Güneren Genç. GPA 3.58/4.00. Full merit scholarship.
@@ -41,9 +48,6 @@ Department of Economics, OSTIM Technical University, Ankara, Türkiye\
 
 **2015** · B.A. in Economics, Istanbul Commerce University\
 GPA 3.29/4.00. Turkish Council of Higher Education merit scholarship.
-
-**From 2026** · Ph.D. in Economics, Graduate School of Economics, Finance and Management (GSEFM), Goethe University Frankfurt\
-Admitted for the winter semester 2026/27 with tuition exemption.
 
 ## Fields
 
@@ -70,6 +74,7 @@ Presentili International, Saide Group and Apxpress Group.
 
 ## Honours and scholarships
 
+- Tuition exemption, GSEFM, Goethe University Frankfurt, for the winter semester 2026/27
 - Full merit scholarship for the Ph.D., Istanbul Commerce University (ranked second in the master's cohort)
 - Full merit scholarship for the M.A., Istanbul Commerce University (ranked first in the bachelor's cohort)
 - Turkish Council of Higher Education merit scholarship for the B.A.

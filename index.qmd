@@ -1,6 +1,6 @@
 ---
 pagetitle: "Tuğba Ortay Baykal"
-description-meta: "Tuğba Ortay Baykal, Ph.D. — international trade, trade policy and applied econometrics. Department of Economics, OSTIM Technical University, Ankara, Türkiye."
+description-meta: "Tuğba Ortay Baykal, Ph.D. Economist working on international trade, trade policy and applied econometrics. Doctoral researcher at GSEFM, Goethe University Frankfurt, and Department of Economics, OSTIM Technical University, Ankara."
 ---
 
 ```{r}
@@ -16,8 +16,10 @@ n <- pub_counts(pubs)
 
 ::: {.hb-hero-role}
 **Ph.D. in International Trade**<br>
-Department of Economics, OSTIM Technical University<br>
-Ankara, Türkiye
+Doctoral researcher, Graduate School of Economics, Finance and Management
+(GSEFM), **Goethe University Frankfurt**<br>
+Department of Economics, OSTIM Technical University, Ankara<br>
+Frankfurt Rhine-Main, Germany
 :::
 
 I am an economist working on international trade and trade policy. Most of what
@@ -54,7 +56,7 @@ portrait<br>goes here
 :::
 
 ::: {.hb-links}
-[Curriculum vitae](cv.qmd) [Research](research.qmd) [Data & code](data-code.qmd) [Email](mailto:tugba.baykal@ostimteknik.edu.tr) [ORCID](https://orcid.org/0009-0001-1414-2523)
+[Curriculum vitae](cv.qmd) [Research](research.qmd) [Data & code](data-code.qmd) [Email](mailto:tugba.baykal@ostimteknik.edu.tr) [ORCID](https://orcid.org/0009-0001-1414-2523) [LinkedIn](https://www.linkedin.com/in/tugbaortaybaykal/)
 <!-- Add once the profile exists:  [Google Scholar](PUT-URL-HERE) -->
 :::
 
@@ -81,6 +83,10 @@ cat(sprintf(
 
 ## Contact
 
-Department of Economics, OSTIM Technical University, Ankara, Türkiye<br>
+Graduate School of Economics, Finance and Management (GSEFM), Goethe University
+Frankfurt<br>
+Department of Economics, OSTIM Technical University, Ankara, Türkiye
+
 [tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr)<br>
-ORCID [0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523)
+[s4847066@stud.uni-frankfurt.de](mailto:s4847066@stud.uni-frankfurt.de)<br>
+ORCID [0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523) · [LinkedIn](https://www.linkedin.com/in/tugbaortaybaykal/)

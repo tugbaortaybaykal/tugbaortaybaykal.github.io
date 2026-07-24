@@ -18,12 +18,13 @@ deposited on acceptance where the journal requires it.
 Protectionist-intensity indices from official WTO text
 :::
 ::: {.hb-asset-body}
-Quarterly, country-level indicators classified from WTO Trade Policy Review
-reports and SPS/TBT notifications by a frontier large language model, validated
-against human coding at Cohen's κ above 0.8 and benchmarked against the
-Caldara–Iacoviello geopolitical-risk index, Global Trade Alert red-measure
-counts and applied MFN tariffs. The pipeline is designed to be re-pointed at a
-different construct, not only at protection.
+Quarterly, country-level indicators for 13 emerging economies over 2012–2025,
+classified from WTO Trade Policy Review reports and SPS/TBT notifications by a
+frontier large language model, validated against human hand-coding at Cohen's
+κ = 0.92 and benchmarked against the Caldara–Iacoviello geopolitical-risk
+index, Global Trade Alert red-measure counts and applied MFN tariffs. The
+pipeline is designed to be re-pointed at a different construct, not only at
+protection.
 :::
 ::: {.hb-asset-from}
 Built for "Frontier-LLM Measurement of Protectionist Intensity" · index series to be released with the published article

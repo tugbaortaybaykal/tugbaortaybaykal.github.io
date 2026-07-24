@@ -51,8 +51,9 @@
   pages: "210–220"
   doi: "10.20525/ijrbs.v15i3.4903"
   summary: >
-    An event study of regional-trade-agreement phase-in, showing that the export response
-    accumulates over years rather than arriving at entry into force.
+    Turkey's regional trade agreements deliver cumulative export gains of up to 820 per cent,
+    but they build gradually over twelve years rather than arriving at entry into force.
+    Liberalisation behaves like a long-horizon investment, not a switch.
   tags: [Trade agreements, Event study, Turkey]
 
 - id: 8
@@ -62,9 +63,11 @@
   status: published
   journal: "Journal of Business Economics and Finance"
   summary: >
-    The distance puzzle in Turkish trade dissolves under structural estimation; what looked
-    like a rising distance elasticity is a specification artefact, and the residual pattern
-    is a developing-country phenomenon.
+    On CEPII data for 1996–2020, Türkiye's distance elasticity falls by roughly 65 per cent,
+    from about −1.70 to −0.58, once heteroskedasticity, zero trade flows and home bias are
+    handled properly. The distance puzzle is largely an estimation artefact rather than
+    evidence of exceptional geographic barriers; what survives is informational,
+    institutional and currency friction, with exchange-rate volatility the sharpest channel.
   tags: [Distance puzzle, Structural gravity]
   featured: 6
 
@@ -75,10 +78,13 @@
   status: published
   journal: "Bookarion Journal of Economics and Finance"
   volume: "1(1)"
+  pages: "25–42"
   doi: "10.64734/bjef.1-1-02"
   summary: >
-    Heterogeneous panel causality between economic freedom and innovation, estimated
-    separately by income group.
+    Across 116 countries for 2013–2025, estimated with second-generation panel methods
+    (Pesaran CD, CADF/CIPS and Dumitrescu–Hurlin causality), the direction of causation
+    reverses with income. In richer economies innovation Granger-causes economic freedom; in
+    lower-income economies freedom causes innovation. The policy content is about sequencing.
   tags: [Innovation, Institutions, Panel causality]
 
 - id: 11
@@ -103,11 +109,14 @@
   journal: "International Economics"
   stage: "accepted, in production"
   summary: >
-    Quarterly protectionist-intensity indicators are built directly from WTO Trade Policy
-    Review and SPS/TBT text with a frontier large language model (Cohen's κ above 0.8), then
-    horse-raced against the Caldara–Iacoviello geopolitical-risk index, Global Trade Alert
-    red-measure counts and applied MFN tariffs inside a PPML gravity model. The text-based
-    measure carries information the newspaper- and count-based indices do not.
+    A frontier large language model reads 5,000 sentences of official WTO Trade Policy Review
+    and notification text across 13 emerging economies for 2012–2025, classifying each as
+    protectionist, liberalising or neutral, and agreeing with human hand-coding at a Cohen's
+    κ of 0.92. The resulting quarterly index is then horse-raced against the
+    Caldara–Iacoviello geopolitical-risk index, Global Trade Alert red-measure counts and
+    applied MFN tariffs inside a PPML gravity model. Newspaper-based measures stay quiet
+    until a trade war reaches the headlines; the official text carries the signal years
+    earlier.
   tags: [LLM measurement, Trade policy, PPML gravity, Text as data]
   featured: 1
 
@@ -203,8 +212,14 @@
   year: 2026
   status: review
   summary: >
-    The long-run bilateral trade effects of the 2018 Section 301 tariff regime, seven years on.
-  tags: [Tariffs, US–China, Trade war]
+    A difference-in-differences design over 178 intermediate goods imported by the United
+    States from 14 countries, 2016–2025, with product-by-country and time fixed effects.
+    Diversion is real and still accelerating, from about 22 per cent in the first year to 151
+    per cent beyond five years, but it is overwhelmingly one country: Vietnam gains 845 per
+    cent, and once Vietnam is removed aggregate diversion is statistically insignificant.
+    That concentration, alongside documented transshipment investigations, raises the
+    question of whether sourcing genuinely moved or only the routing did.
+  tags: [Tariffs, US–China, Difference-in-differences, Trade diversion]
 
 - id: 16
   title: "The Cumulative Burden of EU Green Deal Trade-Related Sustainability Measures on Developing-Country Trade: CBAM, EUDR, and CSDDD Through the Lens of WTO Law"
@@ -277,8 +292,10 @@
   year: 2026
   status: review
   summary: >
-    A non-linear ARDL treatment of asymmetric exchange-rate pass-through into Turkish trade
-    flows.
+    Non-linear ARDL estimation on 250 monthly observations for 2005–2025 (CBRT EVDS and
+    TÜİK), showing that Turkish imports respond asymmetrically to real appreciation and
+    depreciation while exports respond to neither. Depreciation is a one-way door: what
+    appreciation lets in, depreciation does not push back out.
   tags: [Exchange rates, NARDL, Asymmetry]
 
 - id: 15
