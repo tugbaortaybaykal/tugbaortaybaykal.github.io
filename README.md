@@ -1,0 +1,128 @@
+# Akademik site — Tuğba Ortay Baykal
+
+Quarto ile kurulmuş statik bir site. Kaynak dosyalar Markdown, çıktı `docs/`
+klasörüne yazılıyor ve GitHub Pages doğrudan o klasörü yayınlıyor. Ne bir
+sunucu, ne bir veritabanı, ne de bozulabilecek bir CI adımı var.
+
+## Günlük kullanım
+
+Bir makalenin durumu değiştiğinde (submitted → R&R → accepted) **tek bir dosyayı**
+düzenlersiniz:
+
+```
+publications.yml
+```
+
+Sonra tek komut:
+
+```bash
+./publish.sh "gold makalesi yayımlandı"
+```
+
+Bu komut siteyi derler, commit eder ve GitHub'a gönderir. Site bir iki dakika
+içinde güncellenir. Yayın listesi hem ana sayfadaki "Selected work" bloğunda hem
+de Research sayfasında aynı dosyadan üretildiği için ikisi asla birbirinden
+ayrı düşemez.
+
+Sadece yerelde görmek isterseniz:
+
+```bash
+~/.local/bin/quarto preview
+```
+
+## Dosyalar
+
+| Dosya | Ne işe yarar |
+|---|---|
+| `publications.yml` | **Yayın listesinin tek doğruluk kaynağı.** Normalde sadece burayı düzenlersiniz. |
+| `_pubs.R` | `publications.yml`'i HTML'e çeviren kod. Açıklama kuralları (hangi durumda dergi adı yazılır) burada. |
+| `index.qmd` | Ana sayfa: tanıtım metni, seçilmiş çalışmalar, iletişim. |
+| `research.qmd` | Tüm yayınlar. İçeriği yok, listeyi `publications.yml`'den üretiyor. |
+| `data-code.qmd` | Veri setleri ve yöntem altyapısı. |
+| `cv.qmd` | CV. Hem sayfayı hem indirilebilir PDF'i **aynı kaynaktan** üretir. |
+| `theme.scss` | Görünüm: serif, lacivert, ince çizgiler, kutusuz. |
+| `_quarto.yml` | Site ayarları, menü, alt bilgi. |
+| `docs/` | Derlenmiş çıktı. Elle düzenlenmez, `publish.sh` üretir. |
+
+## Yayın durumu kuralları (önemli)
+
+`publications.yml` içindeki `status` alanı, o makalenin sitede nasıl
+görüneceğini belirler:
+
+| status | Sitede nasıl görünür |
+|---|---|
+| `published` | Tam künye, dergi adı, DOI |
+| `forthcoming` | Dergi adı ve "accepted, in production" gibi bir not |
+| `randr` | "Revise and resubmit, *Dergi*" (olumlu sinyaldir, yazılır) |
+| `review` | Sadece "Working paper, under review". **Dergi adı yazılmaz.** |
+| `wip` | "Work in progress" |
+
+Değerlendirmedeki makalenin dergi adının yazılmaması iktisat alanındaki
+yerleşik normdur: dergi adı zaman içinde değişirse okuyan kişi ret geçmişini
+okur. Aynı sebeple **dergi adı bu depoda hiçbir yerde tutulmaz**; GitHub Pages
+ücretsiz hesapta depoyu herkese açık olmaya zorladığı için, sayfada gizleyip
+depoda saklamak bilgiyi arka kapıdan sızdırırdı. O eşleşmenin tek adresi
+`makaleler/Submission_Tracker_Baykal.xlsx`.
+
+## İlk kurulum (bir kez)
+
+1. GitHub'da hesap açın ve `KULLANICIADI.github.io` adında **public** bir depo
+   oluşturun (README eklemeden, boş).
+2. Bu klasörde:
+
+   ```bash
+   git init -b main
+   git add -A
+   git commit -m "Akademik site"
+   git remote add origin https://github.com/KULLANICIADI/KULLANICIADI.github.io.git
+   git push -u origin main
+   ```
+
+3. GitHub'da depo → **Settings → Pages**: "Source" olarak *Deploy from a branch*,
+   branch `main`, klasör `/docs` seçin ve kaydedin.
+4. Bir iki dakika sonra site `https://KULLANICIADI.github.io` adresinde açılır.
+
+## Kendi alan adını bağlamak
+
+1. Alan adını alın (Cloudflare Registrar, Namecheap, Porkbun; yıllık 10-15 USD).
+2. Bu klasörde `CNAME` adında bir dosya oluşturun, içinde **tek satır** olsun:
+
+   ```
+   www.alanadiniz.com
+   ```
+
+3. Alan adı sağlayıcınızın DNS panelinde şu kayıtları girin:
+
+   | Tip | İsim | Değer |
+   |---|---|---|
+   | CNAME | `www` | `KULLANICIADI.github.io` |
+   | A | `@` | `185.199.108.153` |
+   | A | `@` | `185.199.109.153` |
+   | A | `@` | `185.199.110.153` |
+   | A | `@` | `185.199.111.153` |
+
+4. GitHub → Settings → Pages → "Custom domain" kutusuna alan adını yazın,
+   ardından **Enforce HTTPS** kutusunu işaretleyin (sertifika birkaç dakikada
+   hazır olur).
+5. `_quarto.yml` içindeki `site-url` satırını yeni adrese göre güncelleyin.
+
+Alan adı sizin olduğu için, ileride kurum değiştirdiğinizde link değişmez.
+
+## Fotoğraf eklemek
+
+Portre fotoğrafını `files/portrait.jpg` olarak koyun, sonra `index.qmd`
+içindeki `hb-portrait` bloğunu şununla değiştirin:
+
+```
+::: {.hb-portrait}
+![](files/portrait.jpg)
+:::
+```
+
+## Makale PDF'i eklemek
+
+PDF'i `files/` içine koyun ve ilgili kaydın altına satır ekleyin:
+
+```yaml
+  pdf: "files/oil-price-cap.pdf"
+```

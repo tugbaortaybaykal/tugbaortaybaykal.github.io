@@ -1,0 +1,84 @@
+---
+title: "Curriculum vitae"
+description-meta: "Curriculum vitae of Tuğba Ortay Baykal, Ph.D., Department of Economics, OSTIM Technical University, Ankara."
+format:
+  html: default
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    geometry: margin=2.5cm
+    fontsize: 11pt
+    mainfont: "Times New Roman"
+    colorlinks: true
+    linkcolor: "black"
+    urlcolor: "black"
+    output-file: "CV_Tugba_Ortay_Baykal"
+---
+
+::: {.content-visible when-format="html"}
+::: {.hb-note}
+[Download this CV as a PDF](CV_Tugba_Ortay_Baykal.pdf). The PDF is generated
+from this page, so the two can never disagree. Full publication details are on
+the [research page](research.qmd).
+:::
+:::
+
+**Tuğba Ortay Baykal, Ph.D.**\
+Department of Economics, OSTIM Technical University, Ankara, Türkiye\
+[tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr) · ORCID [0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523)
+
+## Appointment
+
+**2026–present** · Department of Economics, OSTIM Technical University, Ankara, Türkiye
+
+## Education
+
+**2026** · Ph.D. in International Trade, Istanbul Commerce University\
+*Dissertation:* "Anatomy of Gravitational Force: An Econometric Analysis of Turkey's Bilateral Trade Flows." Advisor: Prof. Dr. Elif Güneren Genç. GPA 3.58/4.00. Full merit scholarship.
+
+**2018** · M.A. in International Trade, Istanbul Commerce University\
+*Thesis:* "Macroeconomic Consequences of FDI: An Empirical Analysis of BRICT Economies." GPA 3.50/4.00. Full merit scholarship.
+
+**2015** · B.A. in Economics, Istanbul Commerce University\
+GPA 3.29/4.00. Turkish Council of Higher Education merit scholarship.
+
+**From 2026** · Ph.D. in Economics, Graduate School of Economics, Finance and Management (GSEFM), Goethe University Frankfurt\
+Admitted for the winter semester 2026/27 with tuition exemption.
+
+## Fields
+
+International trade · Trade policy and contingent protection · Structural gravity and general equilibrium · Sanctions and economic statecraft · Text as data and large-language-model measurement · Applied econometrics · Monetary policy in emerging markets
+
+## Research funding and projects
+
+**2026** · Scholar (*bursiyer*), "Quantifying Turkey's Industrial Strategies and Building a Foreign-Trade-Based Competitiveness Index" (SPRE/IPCI). TÜBİTAK 1001, Social and Human Sciences Innovative Solutions Research Support Programme. Partners: Istanbul Commerce University and the Turkish Foreign Trade Association (TURKTRADE). Proposal in preparation.
+
+## Professional service
+
+**2025** · Referee, *Industrial Policy* (Endüstri Politikası), DergiPark
+
+## Professional experience
+
+**2021–2024** · Research and Market Analyst, George, Istanbul\
+Market and economic research supporting strategic decisions; analysis of international market dynamics.
+
+**2019–2021** · Procurement and Strategic Analyst, LC Waikiki, Istanbul\
+Procurement strategy grounded in economic analysis; price optimisation and data-driven reporting.
+
+**2016–2019** · International Merchandising and Procurement Specialist, Istanbul\
+Presentili International, Saide Group and Apxpress Group.
+
+## Honours and scholarships
+
+- Full merit scholarship for the Ph.D., Istanbul Commerce University (ranked second in the master's cohort)
+- Full merit scholarship for the M.A., Istanbul Commerce University (ranked first in the bachelor's cohort)
+- Turkish Council of Higher Education merit scholarship for the B.A.
+- Academic Excellence Award, Istanbul Commerce University
+
+## Languages
+
+Turkish (native) · English (ÖSYM e-TEP 2026/1: 96.88/120, YDS equivalent 93.75, approximately CEFR C1)
+
+## Technical
+
+Stata · R · Python · LaTeX · Quarto · SAP and ERP systems

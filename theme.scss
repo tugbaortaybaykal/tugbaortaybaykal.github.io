@@ -1,0 +1,358 @@
+/*-- scss:defaults --*/
+
+// ---------------------------------------------------------------------------
+// House look: open frame, serif, navy. The same restraint as the figure theme
+// used in the papers — thin rules, no boxes, no cards, no shadows.
+// ---------------------------------------------------------------------------
+
+$serif: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype",
+        Palatino, "Sitka Text", Georgia, Cambria, "Times New Roman", serif;
+$sans:  -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+
+$navy:       #1b3a5f;
+$navy-deep:  #12283f;
+$ink:        #16181d;
+$muted:      #5c6675;
+$rule:       #e3e7ec;
+
+$font-family-sans-serif: $serif;
+$font-family-serif:      $serif;
+$font-family-monospace:  ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+$font-size-root:   17px;
+$line-height-base: 1.62;
+
+$body-color: $ink;
+$body-bg:    #ffffff;
+$link-color: $navy;
+$link-hover-color: $navy-deep;
+$link-decoration: none;
+$link-hover-decoration: underline;
+
+$headings-font-family:   $serif;
+$headings-font-weight:   600;
+$headings-color:         $navy-deep;
+
+$navbar-bg:              #ffffff;
+$navbar-light-color:     $muted;
+$navbar-light-hover-color: $navy;
+$navbar-light-active-color: $navy-deep;
+
+$grid-gutter-width: 2rem;
+$border-color: $rule;
+
+/*-- scss:rules --*/
+
+:root {
+  --hb-navy: #{$navy};
+  --hb-navy-deep: #{$navy-deep};
+  --hb-muted: #{$muted};
+  --hb-rule: #{$rule};
+  --hb-sans: #{$sans};
+}
+
+body {
+  font-family: #{$serif};
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+// --- Frame -----------------------------------------------------------------
+
+main.content,
+#quarto-content > * {
+  max-width: 46rem;
+}
+
+.page-columns .content {
+  max-width: 46rem;
+}
+
+// --- Navbar: a rule, not a bar ---------------------------------------------
+
+.navbar {
+  border-bottom: 1px solid var(--hb-rule);
+  padding-top: 1.1rem;
+  padding-bottom: 0.9rem;
+  box-shadow: none !important;
+}
+
+.navbar .navbar-brand {
+  font-family: #{$serif};
+  font-size: 1.06rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--hb-navy-deep) !important;
+}
+
+.navbar .nav-link {
+  font-family: var(--hb-sans);
+  font-size: 0.82rem;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  padding-left: 0.85rem !important;
+  padding-right: 0.85rem !important;
+}
+
+.navbar .nav-link.active {
+  color: var(--hb-navy-deep) !important;
+  font-weight: 600;
+}
+
+// --- Headings --------------------------------------------------------------
+
+h1.title {
+  font-size: 1.9rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  margin-bottom: 0.2rem;
+}
+
+h2 {
+  font-family: var(--hb-sans);
+  font-size: 0.79rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--hb-muted);
+  border-bottom: 1px solid var(--hb-rule);
+  padding-bottom: 0.45rem;
+  margin-top: 3rem;
+  margin-bottom: 1.4rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin-top: 1.9rem;
+  margin-bottom: 0.5rem;
+}
+
+// --- Home: identity block --------------------------------------------------
+
+.hb-hero {
+  display: grid;
+  grid-template-columns: 1fr 9.5rem;
+  gap: 2.4rem;
+  align-items: start;
+  margin-top: 0.6rem;
+}
+
+.hb-hero-name {
+  font-size: 2.05rem;
+  font-weight: 600;
+  color: var(--hb-navy-deep);
+  line-height: 1.15;
+  margin: 0 0 0.35rem 0;
+}
+
+.hb-hero-role {
+  font-family: var(--hb-sans);
+  font-size: 0.88rem;
+  color: var(--hb-muted);
+  line-height: 1.55;
+  margin-bottom: 1.15rem;
+}
+
+.hb-hero-role strong {
+  color: var(--hb-navy-deep);
+  font-weight: 600;
+}
+
+.hb-portrait img {
+  width: 100%;
+  border-radius: 2px;
+  filter: grayscale(12%);
+}
+
+.hb-portrait-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--hb-rule);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--hb-sans);
+  font-size: 0.68rem;
+  line-height: 1.45;
+  color: #aeb5bf;
+  padding: 0.6rem;
+}
+
+// --- Quick links row -------------------------------------------------------
+
+.hb-links {
+  font-family: var(--hb-sans);
+  font-size: 0.83rem;
+  letter-spacing: 0.01em;
+  margin-top: 1.5rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--hb-rule);
+}
+
+.hb-links a {
+  margin-right: 1.15rem;
+  white-space: nowrap;
+  border-bottom: 1px solid transparent;
+}
+
+.hb-links a:hover {
+  text-decoration: none;
+  border-bottom-color: var(--hb-navy);
+}
+
+// --- Publication entries ---------------------------------------------------
+
+.pub {
+  margin-bottom: 1.85rem;
+  padding-left: 3.4rem;
+  position: relative;
+}
+
+// The year sits in its own gutter, right-aligned so the column of years reads
+// as a column and never touches the title beside it.
+.pub-num {
+  position: absolute;
+  left: 0;
+  top: 0.3rem;
+  width: 2.5rem;
+  text-align: right;
+  font-family: var(--hb-sans);
+  font-size: 0.72rem;
+  color: #b6bcc6;
+  font-variant-numeric: tabular-nums;
+}
+
+.pub-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--hb-navy-deep);
+  line-height: 1.4;
+  margin-bottom: 0.22rem;
+}
+
+.pub-meta {
+  font-family: var(--hb-sans);
+  font-size: 0.8rem;
+  color: var(--hb-muted);
+  margin-bottom: 0.42rem;
+}
+
+.pub-meta .pub-venue {
+  font-style: italic;
+}
+
+.pub-meta .pub-stage {
+  color: #7a838f;
+}
+
+.pub-summary {
+  font-size: 0.945rem;
+  line-height: 1.58;
+  color: #33383f;
+  margin-bottom: 0.4rem;
+}
+
+.pub-foot {
+  font-family: var(--hb-sans);
+  font-size: 0.74rem;
+  color: #8b939e;
+  letter-spacing: 0.012em;
+}
+
+.pub-foot a {
+  border-bottom: 1px solid rgba(27, 58, 95, 0.25);
+}
+
+.pub-foot a:hover {
+  text-decoration: none;
+  border-bottom-color: var(--hb-navy);
+}
+
+.pub-tags {
+  color: #9aa2ad;
+}
+
+// --- Section lead-ins ------------------------------------------------------
+
+.hb-note {
+  font-family: var(--hb-sans);
+  font-size: 0.82rem;
+  color: var(--hb-muted);
+  line-height: 1.55;
+  margin: -0.6rem 0 1.5rem 0;
+}
+
+// --- Asset entries (Data & Code) -------------------------------------------
+
+.hb-asset {
+  padding: 1.05rem 0;
+  border-bottom: 1px solid var(--hb-rule);
+}
+
+.hb-asset:last-child { border-bottom: none; }
+
+.hb-asset-name {
+  font-weight: 600;
+  color: var(--hb-navy-deep);
+  font-size: 1rem;
+  margin-bottom: 0.18rem;
+}
+
+.hb-asset-body { font-size: 0.94rem; line-height: 1.55; color: #33383f; }
+
+.hb-asset-from {
+  font-family: var(--hb-sans);
+  font-size: 0.75rem;
+  color: #8b939e;
+  margin-top: 0.3rem;
+}
+
+// --- Footer ----------------------------------------------------------------
+
+.nav-footer {
+  border-top: 1px solid var(--hb-rule);
+  font-family: var(--hb-sans);
+  font-size: 0.76rem;
+  color: var(--hb-muted);
+  margin-top: 4rem;
+  padding-top: 1.2rem;
+}
+
+.nav-footer a { color: var(--hb-muted); }
+.nav-footer a:hover { color: var(--hb-navy); }
+
+// --- Mobile ----------------------------------------------------------------
+
+@media (max-width: 640px) {
+  :root { font-size: 16px; }
+
+  .hb-hero {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+
+  // Name, then a small portrait, then the affiliation and the prose.
+  .hb-portrait { max-width: 8.5rem; }
+
+  .hb-hero-name { font-size: 1.7rem; }
+
+  .hb-links a {
+    display: inline-block;
+    margin-bottom: 0.4rem;
+  }
+
+  .pub { padding-left: 0; }
+  .pub-num { position: static; display: block; margin-bottom: 0.15rem; }
+}
+
+// --- Print (someone will print the CV page) --------------------------------
+
+@media print {
+  .navbar, .nav-footer { display: none; }
+  body { font-size: 10.5pt; }
+  a { color: #000; text-decoration: none; }
+}

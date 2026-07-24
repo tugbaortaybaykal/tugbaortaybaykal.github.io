@@ -1,0 +1,86 @@
+---
+pagetitle: "Tuğba Ortay Baykal"
+description-meta: "Tuğba Ortay Baykal, Ph.D. — international trade, trade policy and applied econometrics. Department of Economics, OSTIM Technical University, Ankara, Türkiye."
+---
+
+```{r}
+#| include: false
+source("_pubs.R")
+pubs <- load_pubs()
+n <- pub_counts(pubs)
+```
+
+::: {.hb-hero}
+::: {.hb-hero-text}
+<h1 class="hb-hero-name">Tuğba Ortay Baykal</h1>
+
+::: {.hb-hero-role}
+**Ph.D. in International Trade**<br>
+Department of Economics, OSTIM Technical University<br>
+Ankara, Türkiye
+:::
+
+I am an economist working on international trade and trade policy. Most of what
+I do turns on one question: when a government reaches for a protective
+instrument, whether an antidumping duty, a sanction or a carbon border levy,
+who actually ends up paying for it, and through which channel?
+
+Answering that question carefully has pushed me in two directions at once. The
+first is measurement. Trade policy is written down in official documents long
+before it appears in a tariff line, and the standard indices read newspapers
+instead. I build policy measures directly from that official text with large
+language models, then make them compete against the established alternatives
+inside a structural gravity model rather than simply asserting that they are
+better. The second is general equilibrium. A duty imposed on one exporter is
+not a transfer from that exporter to the importing country; it travels through
+an input–output network, and the incidence that survives that journey is
+frequently not the one the headline number implies.
+
+Current projects apply this to the wall of contingent protection that has
+formed around China since 2009, to the negligibility thresholds that quietly
+terminate antidumping investigations, and to the enforcement of the G7 oil
+price cap, where vessel-level records reveal which instrument actually bound.
+Alongside the trade work I write on monetary policy and central-bank
+communication in emerging markets, much of it with Melikşah Baykal.
+:::
+
+::: {.hb-portrait}
+<!-- To add a photo: put a portrait at files/portrait.jpg and replace this whole
+     block with:   ![](files/portrait.jpg)                                    -->
+::: {.hb-portrait-placeholder}
+portrait<br>goes here
+:::
+:::
+:::
+
+::: {.hb-links}
+[Curriculum vitae](cv.qmd) [Research](research.qmd) [Data & code](data-code.qmd) [Email](mailto:tugba.baykal@ostimteknik.edu.tr) [ORCID](https://orcid.org/0009-0001-1414-2523)
+<!-- Add once the profile exists:  [Google Scholar](PUT-URL-HERE) -->
+:::
+
+## Fields
+
+International trade · Trade policy and contingent protection · Structural
+gravity and general equilibrium · Sanctions and economic statecraft · Text as
+data and large-language-model measurement · Applied econometrics · Monetary
+policy in emerging markets
+
+## Selected work
+
+```{r}
+#| results: asis
+print_featured(pubs, n = 6)
+```
+
+```{r}
+#| results: asis
+cat(sprintf(
+  "<p class='hb-note'>The full list runs to %d works: %d published, %d forthcoming, %d under revision and %d working papers. <a href='research.qmd'>See all research →</a></p>",
+  n$total, n$published, n$forthcoming, n$randr, n$review))
+```
+
+## Contact
+
+Department of Economics, OSTIM Technical University, Ankara, Türkiye<br>
+[tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr)<br>
+ORCID [0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523)

@@ -1,0 +1,17 @@
+# Quarto ara dosyaları
+/.quarto/
+*.knit.md
+*.rmarkdown
+/*_files/
+
+# macOS
+.DS_Store
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+
+# NOT: docs/ KLASÖRÜ ES GEÇİLMEZ. GitHub Pages tam olarak onu yayınlıyor.
+
+**/*.quarto_ipynb

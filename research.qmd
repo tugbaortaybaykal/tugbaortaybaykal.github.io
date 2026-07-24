@@ -1,0 +1,51 @@
+---
+title: "Research"
+description-meta: "Publications, forthcoming articles and working papers by Tuğba Ortay Baykal on trade policy, sanctions, structural gravity and applied econometrics."
+---
+
+```{r}
+#| include: false
+source("_pubs.R")
+pubs <- load_pubs()
+```
+
+::: {.hb-note}
+Working papers are listed without a journal name until a decision is in hand.
+Drafts of papers under review are available on request.
+:::
+
+## Published
+
+```{r}
+#| results: asis
+print_group(pubs, "published")
+```
+
+## Forthcoming
+
+```{r}
+#| results: asis
+print_group(pubs, "forthcoming")
+```
+
+## Revise and resubmit
+
+```{r}
+#| results: asis
+print_group(pubs, "randr")
+```
+
+## Working papers
+
+```{r}
+#| results: asis
+print_group(pubs, "review")
+```
+
+```{r}
+#| results: asis
+if (any(vapply(pubs, function(p) identical(p$status, "wip"), logical(1)))) {
+  cat("<h2>Work in progress</h2>\n")
+  print_group(pubs, "wip")
+}
+```

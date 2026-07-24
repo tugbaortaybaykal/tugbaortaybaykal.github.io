@@ -1,0 +1,292 @@
+# ---------------------------------------------------------------------------
+# publications.yml — the SINGLE SOURCE OF TRUTH for the research page.
+#
+# Edit this file only. `research.qmd` and the "Selected work" block on the home
+# page are both generated from it, so a status change is a one-line edit here.
+#
+# status:  published | forthcoming | randr | review | wip
+#   published    -> full citation, journal named, DOI shown
+#   forthcoming  -> journal named ("accepted, in production" etc. via `stage`)
+#   randr        -> journal named, shown as "Revise and resubmit, <journal>"
+#   review       -> listed as a WORKING PAPER; the journal is NEVER printed
+#   wip          -> "Work in progress"
+#
+# NOTE ON WHAT IS *NOT* IN THIS FILE.
+#   The journal a paper is under review at is deliberately absent. GitHub Pages
+#   on a free account requires a PUBLIC repository, so anything written here is
+#   readable by anyone, whether or not the site prints it. Withholding the
+#   journal on the page while storing it in the repo would leak it through the
+#   back door. The submission-to-journal mapping lives in exactly one place:
+#   makaleler/Submission_Tracker_Baykal.xlsx. Never copy it here.
+#
+# featured: <n>  -> also appears in "Selected work" on the home page, at rank n.
+#                   1 sits at the top. Six are shown. The order of the shop
+#                   window is an editorial choice, so it is stated here rather
+#                   than inherited from the order of this file.
+# ---------------------------------------------------------------------------
+
+# ============================== PUBLISHED ==================================
+
+- id: 9
+  title: "Reassessing Bilateral Trade Flows of an Emerging Economy through Structural Gravity: Case from Turkey"
+  authors: "Baykal, T. O. and E. G. Genç"
+  year: 2026
+  status: published
+  journal: "International Journal of Research in Business and Social Science"
+  volume: "14(9)"
+  pages: "257–273"
+  doi: "10.20525/ijrbs.v14i9.4614"
+  summary: >
+    PPML structural gravity for Turkish bilateral trade, 1996–2023, with exchange-rate
+    volatility, political stability and institutional quality as the objects of interest.
+  tags: [Structural gravity, PPML, Turkey]
+
+- id: 7
+  title: "Gradual Gains: The Dynamic Export Effects of Turkey's Regional Trade Agreements"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: published
+  journal: "International Journal of Research in Business and Social Science"
+  volume: "15(3)"
+  pages: "210–220"
+  doi: "10.20525/ijrbs.v15i3.4903"
+  summary: >
+    An event study of regional-trade-agreement phase-in, showing that the export response
+    accumulates over years rather than arriving at entry into force.
+  tags: [Trade agreements, Event study, Turkey]
+
+- id: 8
+  title: "No Puzzle After All? Distance Elasticities in Turkish Trade Under Structural Estimation"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: published
+  journal: "Journal of Business Economics and Finance"
+  summary: >
+    The distance puzzle in Turkish trade dissolves under structural estimation; what looked
+    like a rising distance elasticity is a specification artefact, and the residual pattern
+    is a developing-country phenomenon.
+  tags: [Distance puzzle, Structural gravity]
+  featured: 6
+
+- id: 6
+  title: "The Heterogeneous Causality Between Economic Freedom and Innovation: A Panel Data Analysis Across Income Groups"
+  authors: "Baykal, T. O. and E. G. Genç"
+  year: 2026
+  status: published
+  journal: "Bookarion Journal of Economics and Finance"
+  volume: "1(1)"
+  doi: "10.64734/bjef.1-1-02"
+  summary: >
+    Heterogeneous panel causality between economic freedom and innovation, estimated
+    separately by income group.
+  tags: [Innovation, Institutions, Panel causality]
+
+- id: 11
+  title: "The Macroeconomic Effect of FDI in BRICT Countries"
+  authors: "Ortay Gökçe, T."
+  year: 2017
+  status: published
+  journal: "Istanbul Commerce University Journal of Entrepreneurship"
+  volume: "1(2)"
+  pages: "55–64"
+  summary: >
+    The foreign-direct-investment–growth nexus in a BRICT panel.
+  tags: [FDI, Growth]
+
+# ============================ FORTHCOMING ==================================
+
+- id: 18
+  title: "Frontier-LLM Measurement of Protectionist Intensity in Official WTO Documents: Evidence from Emerging Economies"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: forthcoming
+  journal: "International Economics"
+  stage: "accepted, in production"
+  summary: >
+    Quarterly protectionist-intensity indicators are built directly from WTO Trade Policy
+    Review and SPS/TBT text with a frontier large language model (Cohen's κ above 0.8), then
+    horse-raced against the Caldara–Iacoviello geopolitical-risk index, Global Trade Alert
+    red-measure counts and applied MFN tariffs inside a PPML gravity model. The text-based
+    measure carries information the newspaper- and count-based indices do not.
+  tags: [LLM measurement, Trade policy, PPML gravity, Text as data]
+  featured: 1
+
+- id: 2
+  title: "Geopolitical Alignment and Central Bank Gold Accumulation: Evidence of Concentration, Not Coordination"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: forthcoming
+  journal: "Journal of Research in Economics"
+  summary: >
+    In a panel of 129 countries over 2002–2024, United Nations voting alignment does not
+    predict official gold buying; sanctions exposure does. The post-2022 accumulation is
+    concentrated rather than coordinated, and Poland and several NATO members out-buy the
+    BRICS.
+  tags: [Reserves, Dedollarisation, Sanctions, Geopolitics]
+  featured: 5
+
+- id: 10
+  title: "Yaratıcı Yıkım ve Ticaret: Teknolojik İnovasyonun Konjonktürel Dalgalanmalardaki İzleri"
+  authors: "Baykal, T. O. and E. G. Genç"
+  year: 2026
+  status: forthcoming
+  type: "Book chapter"
+  journal: "In E. G. Genç (Ed.), *Ticaret, Teknoloji ve Tefekkür Ekosistemi*, Istanbul Commerce University Press"
+  summary: >
+    Schumpeterian creative destruction and trade over the business cycle.
+  tags: [Creative destruction, Trade, Business cycles]
+
+# ====================== REVISE AND RESUBMIT ================================
+
+- id: 5
+  title: "Did the G7 Oil Price Cap Bind? War Premium Decay, Shadow Fleets, and the Russian Crude Discount"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: randr
+  journal: "Review of World Economics"
+  summary: >
+    Daily Brent–Urals spreads are combined with vessel-level shadow-fleet cargo records for
+    January 2020 to January 2026. An event study, a panel and a war-premium-decay half-life
+    model together show that the January 2025 tanker designations compressed the shadow-fleet
+    share by more than the price cap itself did, which reframes what sanctions design should
+    target.
+  tags: [Sanctions, Energy, Event study, Shadow fleet]
+  featured: 3
+
+- id: 12
+  title: "The Anchoring of Inflation Expectations in Türkiye: Evidence from the Orthodox Policy Shift"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: randr
+  journal: "Industrial Policy"
+  summary: >
+    A Bomfim–Rudebusch anchoring test with Andrews and Bai–Perron break tests, CUSUM
+    diagnostics and rolling sensitivities, applied around the June 2023 return to orthodox
+    monetary policy. The evidence for re-anchoring is early and partial rather than settled.
+  tags: [Inflation expectations, Monetary policy, Türkiye, Structural breaks]
+
+# ========================== WORKING PAPERS =================================
+# No journal names here — see the note at the top of this file.
+
+- id: 20
+  title: "Peer-Homophily and the General-Equilibrium Welfare Incidence of Trade Remedies Against China"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    Two objects are estimated over forty importing blocs for 2009–2025. First, a
+    trade-structure peer-homophily hazard for first adoption of contingent protection: a
+    one-standard-deviation increase in peer exposure raises the adoption hazard by roughly
+    forty per cent, driven by antidumping. Second, the structural-gravity general-equilibrium
+    welfare incidence of that wall, with an input–output network and a trade-cost wedge. The
+    burden falls robustly on China, and the comfortable majority-gains reading erodes once
+    the input–output network is allowed to transmit it.
+  tags: [Trade remedies, Policy diffusion, Structural gravity, General equilibrium]
+  featured: 2
+
+- id: 21
+  title: "The 3% Line: A Within-Petition Estimate of the Effect of Antidumping Duties on Targeted Exports"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    The three-per-cent negligibility threshold that terminates an antidumping investigation
+    is used as identifying variation. A within-petition difference-in-differences design
+    across seven jurisdictions puts the effect on targeted exports at roughly −0.95 log
+    points, with no evidence of manipulation around the cut-off.
+  tags: [Antidumping, Difference-in-differences, Regression discontinuity, WTO]
+  featured: 4
+
+- id: 1
+  title: "Seven Years Without Recovery: U.S.–China Trade Under Section 301 Tariffs"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    The long-run bilateral trade effects of the 2018 Section 301 tariff regime, seven years on.
+  tags: [Tariffs, US–China, Trade war]
+
+- id: 16
+  title: "The Cumulative Burden of EU Green Deal Trade-Related Sustainability Measures on Developing-Country Trade: CBAM, EUDR, and CSDDD Through the Lens of WTO Law"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    The carbon border adjustment mechanism, the deforestation regulation and the corporate
+    sustainability due-diligence directive are read not one at a time but as an overlapping
+    compliance stack, and that cumulative burden is then assessed against WTO law.
+  tags: [EU Green Deal, CBAM, WTO law, Regulatory burden]
+
+- id: 4
+  title: "The Distributional Effects of Economic Sanctions: Evidence from EU Energy-Intensive Imports"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    Difference-in-differences and PPML on monthly bilateral trade for twenty-seven EU
+    importers and ten exporters in steel, aluminium and fertiliser, 2019–2025. Russian
+    imports fall by about thirty-six per cent, but central and eastern Europe absorbs −51
+    per cent against −30 per cent in the west, and Turkey, China and India step in as
+    replacement suppliers.
+  tags: [Sanctions, Energy, PPML, Trade diversion]
+
+- id: 14
+  title: "Which Financial Channel Co-Moves with Trade? Development-Level Evidence from a Bilateral Panel of Local Projections"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    Channel-specific bilateral local projections separate which financial linkage actually
+    moves with trade, and how that answer changes with the development level of the pair.
+  tags: [Financial integration, Local projections, Trade]
+
+- id: 17
+  title: "Credibility, Communication, and Currency Markets: LLM Sentiment Analysis of Emerging Market Central Banks"
+  authors: "Baykal, T. O. and M. Baykal"
+  year: 2026
+  status: review
+  summary: >
+    Large-language-model and FinBERT sentiment measures of emerging-market central-bank
+    communication are mapped into exchange rates through local projections, isolating a
+    credibility channel.
+  tags: [Central bank communication, Text as data, Exchange rates]
+
+- id: 13
+  title: "Sectoral Asymmetries in Monetary Policy Transmission: Evidence from Türkiye's Post-2023 Tightening"
+  authors: "Baykal, T. O. and M. Baykal"
+  year: 2026
+  status: review
+  summary: >
+    Sectoral heterogeneity in the transmission of Türkiye's post-2023 tightening cycle.
+  tags: [Monetary transmission, Sectoral heterogeneity, Türkiye]
+
+- id: 19
+  title: "Branches Without Intermediation: The Regional Economic Effects of Public Participation Banks in Türkiye"
+  authors: "Baykal, T. O. and M. Baykal"
+  year: 2026
+  status: review
+  summary: >
+    Difference-in-differences with spatial econometrics on public participation-bank branch
+    openings, asking whether new branches translate into regional intermediation or only
+    into physical presence.
+  tags: [Banking, Regional economics, Difference-in-differences, Spatial]
+
+- id: 3
+  title: "Asymmetric Effects of Real Exchange Rate Changes on Turkish Trade Flows: Evidence from NARDL"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    A non-linear ARDL treatment of asymmetric exchange-rate pass-through into Turkish trade
+    flows.
+  tags: [Exchange rates, NARDL, Asymmetry]
+
+- id: 15
+  title: "Does Gender Inequality Impede Green Economic Performance? Evidence from Developing Countries"
+  authors: "Baykal, T. O."
+  year: 2026
+  status: review
+  summary: >
+    Panel fixed effects with a mediation analysis linking gender inequality to the ecological
+    footprint and to renewable-energy uptake across developing countries.
+  tags: [Gender, Green economy, Mediation analysis]

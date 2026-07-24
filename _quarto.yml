@@ -1,0 +1,64 @@
+project:
+  type: website
+  # Render into docs/ so GitHub Pages can serve straight from the main branch
+  # (Settings > Pages > Source: "Deploy from a branch" > main > /docs).
+  # No CI, no gh-pages branch, nothing that can silently break.
+  output-dir: docs
+  resources:
+    - "files/**"
+    - ".nojekyll"
+  # CNAME (the custom domain) is copied into docs/ by publish.sh after render,
+  # so that a not-yet-purchased domain can never break a build.
+
+website:
+  title: "Tuğba Ortay Baykal"
+  description: "Tuğba Ortay Baykal, Ph.D. — international trade, trade policy and applied econometrics. Department of Economics, OSTIM Technical University, Ankara."
+  site-url: "https://www.tugbabaykal.com"
+  favicon: files/favicon.svg
+  open-graph: true
+  twitter-card: false
+
+  # A four-page site does not need a search box; it is one more thing on screen.
+  search: false
+
+  navbar:
+    title: "Tuğba Ortay Baykal"
+    pinned: false
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: data-code.qmd
+        text: Data & Code
+      - href: cv.qmd
+        text: CV
+    right:
+      - text: Email
+        href: "mailto:tugba.baykal@ostimteknik.edu.tr"
+      - text: ORCID
+        href: "https://orcid.org/0009-0001-1414-2523"
+
+  page-footer:
+    border: false
+    left: |
+      Tuğba Ortay Baykal, Ph.D. · Department of Economics, OSTIM Technical University, Ankara, Türkiye
+    right: |
+      [tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr) · [ORCID 0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523)
+
+format:
+  html:
+    theme: [litera, theme.scss]
+    toc: false
+    anchor-sections: false
+    link-external-newwindow: true
+    link-external-icon: false
+    smooth-scroll: true
+    email-obfuscation: references
+    lang: en
+
+execute:
+  freeze: false
+  echo: false
+  warning: false
+  message: false

@@ -1,0 +1,163 @@
+---
+title: "Data & code"
+description-meta: "Datasets, measurement pipelines and estimation code behind the trade-policy and sanctions papers of Tuğba Ortay Baykal."
+---
+
+::: {.hb-note}
+What follows is the data infrastructure behind the papers, with availability
+stated honestly for each item. Some series are built from licensed commercial
+feeds and cannot be redistributed; in those cases the construction code and the
+derived, non-proprietary series can still be shared. Replication packages are
+deposited on acceptance where the journal requires it.
+:::
+
+## Measurement
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Protectionist-intensity indices from official WTO text
+:::
+::: {.hb-asset-body}
+Quarterly, country-level indicators classified from WTO Trade Policy Review
+reports and SPS/TBT notifications by a frontier large language model, validated
+against human coding at Cohen's κ above 0.8 and benchmarked against the
+Caldara–Iacoviello geopolitical-risk index, Global Trade Alert red-measure
+counts and applied MFN tariffs. The pipeline is designed to be re-pointed at a
+different construct, not only at protection.
+:::
+::: {.hb-asset-from}
+Built for "Frontier-LLM Measurement of Protectionist Intensity" · index series to be released with the published article
+:::
+:::
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Central-bank communication sentiment, emerging markets
+:::
+::: {.hb-asset-body}
+Large-language-model and FinBERT sentiment scores for emerging-market
+central-bank statements, aligned to policy meeting dates and matched to
+high-frequency exchange-rate windows for local-projection estimation.
+:::
+::: {.hb-asset-from}
+Built for "Credibility, Communication, and Currency Markets" · available on request
+:::
+:::
+
+## Trade-policy panels
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Contingent-protection adoption panel, 40 importing blocs, 2009–2025
+:::
+::: {.hb-asset-body}
+First-adoption timing for antidumping, countervailing and safeguard measures
+against China, combined with trade-structure similarity weights, so that policy
+diffusion can be estimated as a hazard on peer exposure rather than as a
+correlation across contemporaneous counts. Built from Global Trade Alert
+records joined to CEPII BACI at HS6.
+:::
+::: {.hb-asset-from}
+Built for "Peer-Homophily and the General-Equilibrium Welfare Incidence of Trade Remedies Against China"
+:::
+:::
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Hand-coded antidumping case registry, seven jurisdictions
+:::
+::: {.hb-asset-body}
+Petition-level records for the United States, Canada, the European Union,
+India, Brazil, Australia and Malaysia, coded so that named respondents can be
+compared within the same petition, including the import-share tests that decide
+negligibility termination. This is the identifying variation for the
+three-per-cent-line design and, as far as I know, does not exist elsewhere in
+assembled form.
+:::
+::: {.hb-asset-from}
+Built for "The 3% Line" · replication deposit due at acceptance
+:::
+:::
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+EU bilateral sanctions panel, energy-intensive goods
+:::
+::: {.hb-asset-body}
+Monthly bilateral trade for 27 EU importers and 10 exporters in steel,
+aluminium and fertiliser, 2019–2025, structured for difference-in-differences
+and PPML estimation of sanctions incidence and of replacement-supplier entry.
+:::
+::: {.hb-asset-from}
+Built for "The Distributional Effects of Economic Sanctions" · available on request
+:::
+:::
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Official gold holdings and geopolitical alignment, 129 countries, 2002–2024
+:::
+::: {.hb-asset-body}
+Central-bank gold reserves merged with Bailey–Strezhnev–Voeten United Nations
+ideal points and sanctions-exposure indicators, assembled to separate an
+alignment story from a risk-exposure story.
+:::
+::: {.hb-asset-from}
+Built for "Geopolitical Alignment and Central Bank Gold Accumulation" · available on request
+:::
+:::
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Brent–Urals spreads and vessel-level shadow-fleet records
+:::
+::: {.hb-asset-body}
+Daily price spreads with vessel-level cargo and designation records for January
+2020 to January 2026, used for the event study, the panel and the
+war-premium-decay half-life model. The underlying vessel and price feeds are
+licensed and cannot be redistributed; the construction code and the derived
+daily series can be shared.
+:::
+::: {.hb-asset-from}
+Built for "Did the G7 Oil Price Cap Bind?" · code shareable, raw feeds licensed
+:::
+:::
+
+## Estimation code
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Structural gravity with exact-hat general equilibrium
+:::
+::: {.hb-asset-body}
+PPML estimation with high-dimensional fixed effects in `fixest` and `pyfixest`,
+extended to exact-hat-algebra counterfactuals with an input–output network and
+a trade-cost wedge, so that a partial-equilibrium coefficient can be carried
+through to a welfare incidence rather than stopping at the elasticity.
+:::
+::: {.hb-asset-from}
+Used across the gravity, trade-remedy and sanctions papers
+:::
+:::
+
+::: {.hb-asset}
+::: {.hb-asset-name}
+Cross-language replication discipline
+:::
+::: {.hb-asset-body}
+Every headline estimate in a paper is produced twice, once in Python and once
+in R, by two independent scripts reading the same processed data, and the two
+must agree before a number reaches the manuscript. Results are written to a
+single machine-readable file that the manuscript then reads, so no figure in a
+paper of mine contains a hand-typed number.
+:::
+::: {.hb-asset-from}
+Standing practice across the empirical papers
+:::
+:::
+
+## Requests
+
+Data and code are shared for replication and for non-commercial research. Write
+to [tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr)
+and say which paper you need.
