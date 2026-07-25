@@ -146,6 +146,10 @@
   status: forthcoming
   type: "Book chapter"
   journal: "In E. G. Genç (Ed.), *Ticaret, Teknoloji ve Tefekkür Ekosistemi*, Istanbul Commerce University Press"
+  # used only by the BibTeX export
+  booktitle: "Ticaret, Teknoloji ve Tefekkür Ekosistemi"
+  editor: "Genç, Elif Güneren"
+  publisher: "Istanbul Commerce University Press"
   summary: >
     Schumpeterian creative destruction and trade over the business cycle.
   tags: [Creative destruction, Trade, Business cycles]

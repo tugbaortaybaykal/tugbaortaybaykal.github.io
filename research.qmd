@@ -12,6 +12,8 @@ pubs <- load_pubs()
 ::: {.hb-note}
 Working papers are listed without a journal name until a decision is in hand.
 Drafts of papers under review are available on request.
+The whole list is also available as a
+[BibTeX file](files/publications.bib) for reference managers.
 :::
 
 ## Published

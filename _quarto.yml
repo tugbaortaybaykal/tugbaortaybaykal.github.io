@@ -4,6 +4,9 @@ project:
   # (Settings > Pages > Source: "Deploy from a branch" > main > /docs).
   # No CI, no gh-pages branch, nothing that can silently break.
   output-dir: docs
+  # Regenerates files/publications.bib from publications.yml before every build,
+  # so the downloadable .bib can never fall behind the research page.
+  pre-render: make_bib.R
   resources:
     - "files/**"
     - ".nojekyll"
