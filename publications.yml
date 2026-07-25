@@ -110,9 +110,10 @@
   title: "Frontier-LLM Measurement of Protectionist Intensity in Official WTO Documents: Evidence from Emerging Economies"
   authors: "Baykal, T. O."
   year: 2026
-  status: forthcoming
+  status: published
   journal: "International Economics"
-  stage: "accepted, in production"
+  pages: "100735"
+  doi: "10.1016/j.inteco.2026.100735"
   summary: >
     A frontier large language model reads 5,000 sentences of official WTO Trade Policy Review
     and notification text across 13 emerging economies for 2012–2025, classifying each as
