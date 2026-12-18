@@ -1,6 +1,6 @@
 ---
 pagetitle: "Tuğba Ortay Baykal"
-description-meta: "Tuğba Ortay Baykal, Ph.D. Economist working on international trade, trade policy and applied econometrics. Doctoral researcher at GSEFM, Goethe University Frankfurt, and Department of Economics, OSTIM Technical University, Ankara."
+description-meta: "Tuğba Ortay Baykal, Ph.D. Economist working on international trade, trade policy and applied econometrics. at the Department of Economics, OSTIM Technical University, Ankara."
 ---
 
 ```{r}
@@ -16,10 +16,7 @@ n <- pub_counts(pubs)
 
 ::: {.hb-hero-role}
 **Ph.D. in International Trade**<br>
-Doctoral researcher, Graduate School of Economics, Finance and Management
-(GSEFM), **Goethe University Frankfurt**<br>
-Department of Economics, OSTIM Technical University, Ankara<br>
-Frankfurt Rhine-Main, Germany
+Department of Economics, **OSTIM Technical University**, Ankara, Türkiye
 :::
 
 I am an economist working on international trade and trade policy. Most of what
@@ -40,8 +37,8 @@ frequently not the one the headline number implies.
 
 Current projects apply this to the wall of contingent protection that has
 formed around China since 2009, to the negligibility thresholds that quietly
-terminate antidumping investigations, and to the enforcement of the G7 oil
-price cap, where vessel-level records reveal which instrument actually bound.
+terminate antidumping investigations, and to sanctions on Russian crude, where
+vessel-level records show what naming individual tankers does to the trade.
 Alongside the trade work I write on monetary policy and central-bank
 communication in emerging markets, much of it with Melikşah Baykal.
 :::
@@ -77,17 +74,24 @@ print_featured(pubs, n = 6)
 
 ```{r}
 #| results: asis
+# Empty categories are left out, so the sentence never reads "0 forthcoming".
+parts <- c(
+  if (n$published)   sprintf("%d published", n$published),
+  if (n$forthcoming) sprintf("%d forthcoming", n$forthcoming),
+  if (n$randr)       sprintf("%d under revision", n$randr),
+  if (n$review)      sprintf("%d working papers under review", n$review),
+  if (n$wip)         sprintf("%d in progress", n$wip))
+listed <- if (length(parts) > 1) {
+  paste0(paste(head(parts, -1), collapse = ", "), " and ", tail(parts, 1))
+} else parts
 cat(sprintf(
-  "<p class='hb-note'>The full list runs to %d works: %d published, %d forthcoming, %d under revision and %d working papers. <a href='research.qmd'>See all research →</a></p>",
-  n$total, n$published, n$forthcoming, n$randr, n$review))
+  "<p class='hb-note'>The full list runs to %d works: %s. <a href='research.qmd'>See all research →</a></p>",
+  n$total, listed))
 ```
 
 ## Contact
 
-Graduate School of Economics, Finance and Management (GSEFM), Goethe University
-Frankfurt<br>
 Department of Economics, OSTIM Technical University, Ankara, Türkiye
 
 [tugba.baykal@ostimteknik.edu.tr](mailto:tugba.baykal@ostimteknik.edu.tr)<br>
-[s4847066@stud.uni-frankfurt.de](mailto:s4847066@stud.uni-frankfurt.de)<br>
 ORCID [0009-0001-1414-2523](https://orcid.org/0009-0001-1414-2523) · [LinkedIn](https://www.linkedin.com/in/tugbaortaybaykal/)

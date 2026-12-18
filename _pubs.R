@@ -14,7 +14,7 @@ suppressWarnings(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
 # Bump this if the catalogue legitimately shrinks. It exists so that a parsing
 # failure stops the build instead of publishing an empty research page.
-PUBS_MIN <- 21L
+PUBS_MIN <- 23L
 
 load_pubs <- function(path = "publications.yml", min_n = PUBS_MIN) {
   con <- file(path, open = "r", encoding = "UTF-8")
@@ -66,7 +66,7 @@ load_pubs <- function(path = "publications.yml", min_n = PUBS_MIN) {
   st <- p$status
   if (identical(st, "published")) {
     bits <- .venue(p)
-    tail <- c(p$volume, p$pages)
+    tail <- c(p$volume, p$pages, p$note)
     tail <- tail[!vapply(tail, is.null, logical(1))]
     if (length(tail)) bits <- paste0(bits, ", ", paste(unlist(tail), collapse = ", "))
     paste0(bits, ".")
@@ -74,7 +74,9 @@ load_pubs <- function(path = "publications.yml", min_n = PUBS_MIN) {
     stage <- if (!is.null(p$stage)) paste0(" <span class='pub-stage'>(", .esc(p$stage), ")</span>") else ""
     paste0("Forthcoming, ", .venue(p), ".", stage)
   } else if (identical(st, "randr")) {
-    paste0("Revise and resubmit, ", .venue(p), ".")
+    # a `stage` (e.g. a conditional acceptance) replaces the default wording
+    lead <- if (!is.null(p$stage)) .esc(p$stage) else "Revise and resubmit"
+    paste0(lead, ", ", .venue(p), ".")
   } else if (identical(st, "review")) {
     # journal deliberately withheld
     "Working paper, under review."
@@ -149,6 +151,7 @@ pub_counts <- function(pubs) {
     published   = sum(s == "published"),
     forthcoming = sum(s == "forthcoming"),
     randr       = sum(s == "randr"),
-    review      = sum(s == "review")
+    review      = sum(s == "review"),
+    wip         = sum(s == "wip")
   )
 }

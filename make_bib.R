@@ -62,8 +62,9 @@ entry_bib <- function(p) {
           else "unpublished"
 
   note <- switch(p$status,
+    published   = p$note,
     forthcoming = if (!is.null(p$stage)) paste0("Forthcoming (", p$stage, ")") else "Forthcoming",
-    randr       = paste0("Revise and resubmit, ", p$journal),
+    randr       = paste0(p$stage %||% "Revise and resubmit", ", ", p$journal),
     review      = "Working paper, under review",
     wip         = "Work in progress",
     NULL)

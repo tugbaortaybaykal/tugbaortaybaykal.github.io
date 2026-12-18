@@ -59,7 +59,7 @@ correlation across contemporaneous counts. Built from Global Trade Alert
 records joined to CEPII BACI at HS6.
 :::
 ::: {.hb-asset-from}
-Built for "Peer-Homophily and the General-Equilibrium Welfare Incidence of Trade Remedies Against China"
+Built for "Peer Homophily and the General-Equilibrium Welfare Incidence of Trade Remedies Against China"
 :::
 :::
 
@@ -110,17 +110,17 @@ Built for "Geopolitical Alignment and Central Bank Gold Accumulation" · availab
 
 ::: {.hb-asset}
 ::: {.hb-asset-name}
-Brent–Urals spreads and vessel-level shadow-fleet records
+Dated tanker designations and Russian crude loadings
 :::
 ::: {.hb-asset-body}
-Daily price spreads with vessel-level cargo and designation records for January
-2020 to January 2026, used for the event study, the panel and the
-war-premium-decay half-life model. The underlying vessel and price feeds are
-licensed and cannot be redistributed; the construction code and the derived
-daily series can be shared.
+Sanctioned-vessel lists are published as snapshots of who is designated now, not
+of who was designated when, so every designation is dated from the US, UK and EU
+registers by IMO number and matched to cargo records of loadings at Russian
+terminals. The cargo and price feeds are licensed and cannot be redistributed;
+the construction code can be shared.
 :::
 ::: {.hb-asset-from}
-Built for "Did the G7 Oil Price Cap Bind?" · code shareable, raw feeds licensed
+Built for "Enforcement by Name: What Tanker Designations Do to the Russian Crude Trade" · code shareable, raw feeds licensed
 :::
 :::
 

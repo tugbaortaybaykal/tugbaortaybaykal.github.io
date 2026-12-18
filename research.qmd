@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description-meta: "Publications, forthcoming articles and working papers by Tuğba Ortay Baykal on trade policy, sanctions, structural gravity and applied econometrics."
+description-meta: "Publications, papers in revision and working papers by Tuğba Ortay Baykal on trade policy, sanctions, structural gravity and applied econometrics."
 ---
 
 ```{r}
@@ -23,11 +23,13 @@ The whole list is also available as a
 print_group(pubs, "published")
 ```
 
-## Forthcoming
-
 ```{r}
 #| results: asis
-print_group(pubs, "forthcoming")
+# The heading is printed only when something sits under it.
+if (any(vapply(pubs, function(p) identical(p$status, "forthcoming"), logical(1)))) {
+  cat("<h2>Forthcoming</h2>\n")
+  print_group(pubs, "forthcoming")
+}
 ```
 
 ## Revise and resubmit
