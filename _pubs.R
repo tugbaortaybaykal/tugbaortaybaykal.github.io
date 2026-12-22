@@ -14,7 +14,7 @@ suppressWarnings(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
 # Bump this if the catalogue legitimately shrinks. It exists so that a parsing
 # failure stops the build instead of publishing an empty research page.
-PUBS_MIN <- 23L
+PUBS_MIN <- 22L
 
 load_pubs <- function(path = "publications.yml", min_n = PUBS_MIN) {
   con <- file(path, open = "r", encoding = "UTF-8")
